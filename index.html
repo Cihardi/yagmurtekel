@@ -58,6 +58,32 @@
     }
     .iban-holder { color: #e2e8f0; font-weight: 600; margin-top: 4px; }
     .iban-val { color: #fff; font-weight: 700; margin: 8px 0 10px; word-break: break-all; }
+    .promo-footer {
+      margin-top: 26px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      text-align: right;
+    }
+    .promo-brand {
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.2px;
+    }
+    .promo-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      background: rgba(255,255,255,.16);
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid rgba(255,255,255,.28);
+    }
     .toast {
       position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
       background: #111; color: #fff; padding: 10px 16px; border-radius: 8px;
@@ -95,6 +121,14 @@
         <button class="btn" type="button" onclick="copyIban()">IBAN Kopyala</button>
       </div>
     </div>
+
+    <footer class="promo-footer" aria-label="Hazırlayan">
+      <div class="promo-brand">C&amp;P Dijital Kartvizit</div>
+      <a class="promo-btn" href="https://wa.me/905050757923" target="_blank" rel="noopener">
+        <span class="tag t-wa">W</span>
+        İletişim
+      </a>
+    </footer>
   </main>
 
   <div class="toast" id="toast">Kopyalandı</div>
