@@ -24,7 +24,7 @@
     .wrap { width: 100%; max-width: 420px; text-align: center; }
     .avatar {
       width: 118px; height: 118px; border-radius: 50%;
-      object-fit: cover; object-position: center top;
+      object-fit: contain; padding: 6px;
       border: 3px solid rgba(255,255,255,.85);
       margin: 0 auto 14px; display: block; background: #141824;
       color: transparent;
@@ -94,7 +94,7 @@
 </head>
 <body>
   <main class="wrap">
-    <img class="avatar" src="./avatar.jpg" alt="Yağmur Tekel" onerror="this.style.background='#141824'" />
+    <img class="avatar" src="./avatar.png" alt="Yağmur Tekel" onerror="this.style.background='#141824'" />
 
     <div class="icons">
       <a href="tel:+905412597847" aria-label="Beni Ara">☎</a>
